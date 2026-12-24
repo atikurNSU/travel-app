@@ -1,0 +1,50 @@
+{
+ "trips": [
+  {
+   "id": "my22viy7h8g",
+   "to": "cox",
+   "from": "2027-01-07",
+   "d": 3,
+   "n": 2,
+   "style": "Standard",
+   "days": [
+    [
+     "Sunset walk on Laboni beach",
+     "Seafood dinner by the shore"
+    ],
+    [
+     "Himchari hills and waterfall",
+     "Morning at the fish market"
+    ],
+    [
+     "Marine Drive to Inani beach"
+    ]
+   ],
+   "pack": [
+    0
+   ]
+  },
+  {
+   "id": "my22vijah4o",
+   "to": "sree",
+   "from": "2027-01-13",
+   "d": 3,
+   "n": 4,
+   "style": "Budget",
+   "days": [
+    [
+     "Cycle through the tea gardens",
+     "Boat on Baikka Beel"
+    ],
+    [
+     "Lawachara forest trail",
+     "Madhabpur lake"
+    ],
+    [
+     "Seven-layer tea tasting"
+    ]
+   ],
+   "pack": []
+  }
+ ]
+}
