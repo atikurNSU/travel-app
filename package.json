@@ -4,6 +4,7 @@
   "private": true,
   "description": "Pick a place in Bangladesh and get a day plan, a cost estimate and a packing list.",
   "author": "atikurNSU",
+  "license": "MIT",
   "scripts": {
     "start": "node --disable-warning=ExperimentalWarning server.js",
     "test": "node --disable-warning=ExperimentalWarning --test"

@@ -48,3 +48,7 @@ The page sends its data to `/api/state` after each change, and the server saves 
 Owner: [atikurNSU](https://github.com/atikurNSU)
 
 Costs are rough sample figures, not quotes. The list of places is in `travel.js`.
+
+## License
+
+[MIT](LICENSE)
